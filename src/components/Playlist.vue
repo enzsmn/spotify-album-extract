@@ -38,7 +38,8 @@ export default {
     },
   },
   mounted() {
-    if (this.playlist.images.length > 0) {
+    const images = this.playlist.images;
+    if (images && images.length > 0) {
       this.image = this.playlist.images[0].url;
     } else {
       this.image =

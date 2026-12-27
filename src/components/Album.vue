@@ -43,7 +43,8 @@ export default {
     },
   },
   mounted() {
-    if (this.album.images.length > 0) {
+    const images = this.album.images;
+    if (images && images.length > 0) {
       this.image = this.album.images[0].url;
     } else {
       this.image =
